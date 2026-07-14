@@ -292,9 +292,9 @@ This project demonstrates:
 
 # 👨‍💻 Author
 
-Your Name
+Your Name Abhijit Zade
 
-GitHub:
+GitHub:https://github.com/Abhijit1617
 
 
 ---
